@@ -19,23 +19,60 @@ class GPTQ:
         W = layer.weight.data.clone()
         self.rows = W.shape[0]
         self.columns = W.shape[1]
-        self.H = torch.zeros((self.columns, self.columns), device=self.dev)
+        self.H = torch.zeros((self.columns, self.columns), device=self.dev)  #  hessian矩阵
         self.nsamples = 0
 
     def add_batch(self, inp, out):
         
+        #inp = torch.tensor([
+        #     [  # sample 0
+        #         [0.1, 0.2, 0.3, 0.4],  # token 0
+        #         [0.5, 0.6, 0.7, 0.8],  # token 1
+        #         [0.9, 1.0, 1.1, 1.2],  # token 2
+        #     ],
+        #     [  # sample 1
+        #         [1.3, 1.4, 1.5, 1.6],
+        #         [1.7, 1.8, 1.9, 2.0],
+        #         [2.1, 2.2, 2.3, 2.4],
+        #     ],
+        # ])  # inp.shape == [2, 3, 4]
+        
         if len(inp.shape) == 2:
-            inp = inp.unsqueeze(0)
-        tmp = inp.shape[0]
+            inp = inp.unsqueeze(0) #
+        tmp = inp.shape[0] # batch
         if len(inp.shape) == 3:
-            inp = inp.reshape((-1, inp.shape[-1]))
-        inp = inp.t()
-        self.H *= self.nsamples / (self.nsamples + tmp)
+            inp = inp.reshape((-1, inp.shape[-1]))            
+        # inp = [
+        #     [0.1, 0.2, 0.3, 0.4],
+        #     [0.5, 0.6, 0.7, 0.8],
+        #     [0.9, 1.0, 1.1, 1.2],
+        #     [1.3, 1.4, 1.5, 1.6],
+        #     [1.7, 1.8, 1.9, 2.0],
+        #     [2.1, 2.2, 2.3, 2.4],
+        # ]
+        inp = inp.t() # 矩阵转置
+        # inp = [
+        #     [0.1, 0.5, 0.9, 1.3, 1.7, 2.1],
+        #     [0.2, 0.6, 1.0, 1.4, 1.8, 2.2],
+        #     [0.3, 0.7, 1.1, 1.5, 1.9, 2.3],
+        #     [0.4, 0.8, 1.2, 1.6, 2.0, 2.4],
+        # ]
+        self.H *= self.nsamples / (self.nsamples + tmp) # 更新hessian矩阵
         self.nsamples += tmp
         # inp = inp.float()
         inp = math.sqrt(2 / self.nsamples) * inp.float()
+        # inp = [
+        #     [0.1 * math.sqrt(2 / self.nsamples), 0.5 * math.sqrt(2 / self.nsamples), 0.9 * math.sqrt(2 / self.nsamples), 1.3 * math.sqrt(2 / self.nsamples), 1.7 * math.sqrt(2 / self.nsamples), 2.1 * math.sqrt(2 / self.nsamples)],
+        #     [0.2 * math.sqrt(2 / self.nsamples), 0.6 * math.sqrt(2 / self.nsamples), 1.0 * math.sqrt(2 / self.nsamples), 1.4 * math.sqrt(2 / self.nsamples), 1.8 * math.sqrt(2 / self.nsamples), 2.2 * math.sqrt(2 / self.nsamples)],
+        #     [0.3 * math.sqrt(2 / self.nsamples), 0.7 * math.sqrt(2 / self.nsamples), 1.1 * math.sqrt(2 / self.nsamples), 1.5 * math.sqrt(2 / self.nsamples), 1.9 * math.sqrt(2 / self.nsamples), 2.3 * math.sqrt(2 / self.nsamples)],
+        #     [0.4 * math.sqrt(2 / self.nsamples), 0.8 * math.sqrt(2 / self.nsamples), 1.2 * math.sqrt(2 / self.nsamples), 1.6 * math.sqrt(2 / self.nsamples), 2.0 * math.sqrt(2 / self.nsamples), 2.4 * math.sqrt(2 / self.nsamples)],
+        # ]
         # self.H += 2 / self.nsamples * inp.matmul(inp.t())
         self.H += inp.matmul(inp.t())
+        
+        
+        # Hessian矩阵更新公式: H_new = n / (n + tmp) * H_old + 2 / (n + tmp) * (X @ X^T)
+        
 
     def fasterquant(
         self, blocksize=128, percdamp=.01, groupsize=-1, actorder=False, static_groups=False
@@ -167,6 +204,7 @@ def gptq_fwrd(model, dataloader, dev, args):
             cache['i'] += 1
             cache['attention_mask'] = kwargs['attention_mask']
             cache['position_ids'] = kwargs['position_ids']
+            cache['cache_position'] = kwargs.get('cache_position')
             raise ValueError
     layers[0] = Catcher(layers[0])
     for batch in dataloader:
@@ -223,7 +261,7 @@ def gptq_fwrd(model, dataloader, dev, args):
             for name in subset:
                 handles.append(subset[name].register_forward_hook(add_batch(name)))
             for j in range(args.nsamples):
-                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
+                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
             for h in handles:
                 h.remove()
 
@@ -236,7 +274,7 @@ def gptq_fwrd(model, dataloader, dev, args):
                 gptq[name].free()
 
         for j in range(args.nsamples):
-            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
+            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
 
         layers[i] = layer.cpu()
         del layer

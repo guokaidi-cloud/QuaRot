@@ -1,0 +1,81 @@
+diff --git a/e2e/checkpoint_utils/gptq_utils.py b/e2e/checkpoint_utils/gptq_utils.py
+index ea6ce5a..326dd01 100644
+--- a/e2e/checkpoint_utils/gptq_utils.py
++++ b/e2e/checkpoint_utils/gptq_utils.py
+@@ -276,6 +276,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+             cache['i'] += 1
+             cache['attention_mask'] = kwargs['attention_mask']
+             cache['position_ids'] = kwargs['position_ids']
++            cache['cache_position'] = kwargs.get('cache_position')
+             raise ValueError
+     layers[0] = Catcher(layers[0])
+     for batch in dataloader:
+@@ -330,7 +331,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+             for name in subset:
+                 handles.append(subset[name].register_forward_hook(add_batch(name)))
+             for j in range(args.nsamples):
+-                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
++                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
+             for h in handles:
+                 h.remove()
+ 
+@@ -343,7 +344,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+                 gptq[name].free()
+ 
+         for j in range(args.nsamples):
+-            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
++            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
+ 
+         layers[i] = layer.cpu()
+         del layer
+diff --git a/fake_quant/eval_utils.py b/fake_quant/eval_utils.py
+index fc3561b..2799fb5 100644
+--- a/fake_quant/eval_utils.py
++++ b/fake_quant/eval_utils.py
+@@ -66,6 +66,7 @@ def evaluator(model, testenc, dev, args):
+             cache['attention_mask'] = kwargs['attention_mask']
+             if llama_type:
+                 cache['position_ids'] = kwargs['position_ids']
++                cache['cache_position'] = kwargs.get('cache_position')
+             raise ValueError
+     layers[0] = Catcher(layers[0])
+    
+@@ -108,7 +109,7 @@ def evaluator(model, testenc, dev, args):
+             if opt_type:
+                 outs[j] = layer(inps[j], attention_mask=attention_mask)[0]
+             elif llama_type:
+-                outs[j] = layer(inps[j], attention_mask=attention_mask, position_ids=position_ids)[0]
++                outs[j] = layer(inps[j], attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
+         layers[i] = layer.cpu()
+         del layer
+         torch.cuda.empty_cache()
+diff --git a/fake_quant/gptq_utils.py b/fake_quant/gptq_utils.py
+index bb7d1f0..1ea769b 100644
+--- a/fake_quant/gptq_utils.py
++++ b/fake_quant/gptq_utils.py
+@@ -167,6 +167,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+             cache['i'] += 1
+             cache['attention_mask'] = kwargs['attention_mask']
+             cache['position_ids'] = kwargs['position_ids']
++            cache['cache_position'] = kwargs.get('cache_position')
+             raise ValueError
+     layers[0] = Catcher(layers[0])
+     for batch in dataloader:
+@@ -223,7 +224,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+             for name in subset:
+                 handles.append(subset[name].register_forward_hook(add_batch(name)))
+             for j in range(args.nsamples):
+-                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
++                outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
+             for h in handles:
+                 h.remove()
+ 
+@@ -236,7 +237,7 @@ def gptq_fwrd(model, dataloader, dev, args):
+                 gptq[name].free()
+ 
+         for j in range(args.nsamples):
+-            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids)[0]
++            outs[j] = layer(inps[j].unsqueeze(0), attention_mask=attention_mask, position_ids=position_ids, **({'cache_position': cache['cache_position']} if cache.get('cache_position') is not None else {}))[0]
+ 
+         layers[i] = layer.cpu()
+         del layer
