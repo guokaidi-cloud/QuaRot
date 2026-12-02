@@ -1,0 +1,20 @@
+{
+  "image": "quarot:torch2.2.1-cu121",
+  "container": "quarot-run",
+  "source_repo_commit": "5008669",
+  "python": "3.10.12",
+  "torch": "2.2.1+cu121",
+  "cuda_toolkit": "12.1.105",
+  "transformers": "4.38.0",
+  "peft": "0.8.2",
+  "tests": [
+    "pip check",
+    "main.py --help",
+    "Hadamard roundtrip",
+    "INT4 GEMM exact match",
+    "tiny LLaMA rotation + GPTQ + W4A4KV4 + synthetic PPL",
+    "qlinear benchmark batch=1 seq_len=2048",
+    "LM Evaluation Harness imports and six task registration"
+  ],
+  "pretrained_llama2_ppl_run": false
+}

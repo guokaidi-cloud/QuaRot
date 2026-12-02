@@ -1,0 +1,554 @@
+[
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "e562543ed257f1ebd1ec5abf008dee10394cc142113816cd9536d1d0d61ce46c"
+    },
+    "digests": {
+      "blake2b_256": "a7adfbe7d4cffb76da4e478438853b51305361c719cff929ab70a808e7fb75e7",
+      "md5": "b13bb440d294be965157e7300f5d1b98",
+      "sha256": "8d3bad336dd2c93c6bcb3268e8e9876185bda50ebde325ef211fb565c7d15273"
+    },
+    "downloads": -1,
+    "filename": "torch-2.2.1-cp310-cp310-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "b13bb440d294be965157e7300f5d1b98",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.8.0",
+    "size": 755527312,
+    "upload_time": "2024-02-22T19:16:58",
+    "upload_time_iso_8601": "2024-02-22T19:16:58.225480Z",
+    "url": "https://files.pythonhosted.org/packages/a7/ad/fbe7d4cffb76da4e478438853b51305361c719cff929ab70a808e7fb75e7/torch-2.2.1-cp310-cp310-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "b09734a7fed44e84b4c8161934ce532dff1e779ec6822d415644d117f6381070"
+    },
+    "digests": {
+      "blake2b_256": "4bd7ecf66c1cd12dc28b4040b15ab4d17b773b87fa9d29ca16125de01adb36cd",
+      "md5": "d428e3da2df4fa359313348302cf003a",
+      "sha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f"
+    },
+    "downloads": -1,
+    "filename": "numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "d428e3da2df4fa359313348302cf003a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 18240889,
+    "upload_time": "2024-02-05T23:49:25",
+    "upload_time_iso_8601": "2024-02-05T23:49:25.361491Z",
+    "url": "https://files.pythonhosted.org/packages/4b/d7/ecf66c1cd12dc28b4040b15ab4d17b773b87fa9d29ca16125de01adb36cd/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "f494bfbd4ce00128759bc0ff21e7b5cad77a6397902f53a5d0f4398292b6979f"
+    },
+    "digests": {
+      "blake2b_256": "ee86032133892a5de43b5a98200b01aadcad68cc255e274a762f08b8a76d2912",
+      "md5": "bd36c86c36b25ba7fb09e71f2264a873",
+      "sha256": "2ce9818e3e2d8f284c1a964414447ef148d42a5fd5e2a477a7118e574b293ec1"
+    },
+    "downloads": -1,
+    "filename": "filelock-4.1.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "bd36c86c36b25ba7fb09e71f2264a873",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 133003,
+    "upload_time": "2026-10-09T19:57:18",
+    "upload_time_iso_8601": "2026-10-09T19:57:18.716241Z",
+    "url": "https://files.pythonhosted.org/packages/ee/86/032133892a5de43b5a98200b01aadcad68cc255e274a762f08b8a76d2912/filelock-4.1.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+    },
+    "digests": {
+      "blake2b_256": "49d3b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80",
+      "md5": "aaa249e7f620bbcecbcbf2b7b11fbd12",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    "downloads": -1,
+    "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "aaa249e7f620bbcecbcbf2b7b11fbd12",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 45571,
+    "upload_time": "2026-07-02T08:40:04",
+    "upload_time_iso_8601": "2026-07-02T08:40:04.659120Z",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+    },
+    "digests": {
+      "blake2b_256": "a20977d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191",
+      "md5": "9f9b6994240343ef1f6889d194399de5",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+    },
+    "downloads": -1,
+    "filename": "sympy-1.14.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "9f9b6994240343ef1f6889d194399de5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 6299353,
+    "upload_time": "2025-04-27T18:04:59",
+    "upload_time_iso_8601": "2025-04-27T18:04:59.103806Z",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "2e5265dda876ef3c44fefa9e9553499bc564c89a16c95e38bdaf9babc556d1d7"
+    },
+    "digests": {
+      "blake2b_256": "b954dd730b32ea14ea797530a4479b2ed46a6fb250f682a9cfb997e968bf0261",
+      "md5": "89eb175a18e13a9a67f68d7fd2e97b86",
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    "downloads": -1,
+    "filename": "networkx-3.4.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "89eb175a18e13a9a67f68d7fd2e97b86",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 1723263,
+    "upload_time": "2024-10-21T12:39:36",
+    "upload_time_iso_8601": "2024-10-21T12:39:36.247424Z",
+    "url": "https://files.pythonhosted.org/packages/b9/54/dd730b32ea14ea797530a4479b2ed46a6fb250f682a9cfb997e968bf0261/networkx-3.4.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+    },
+    "digests": {
+      "blake2b_256": "62a13d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56",
+      "md5": "845b37cea56edd0f4dbd949244e9d798",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    "downloads": -1,
+    "filename": "jinja2-3.1.6-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "845b37cea56edd0f4dbd949244e9d798",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 134899,
+    "upload_time": "2025-03-05T20:05:00",
+    "upload_time_iso_8601": "2025-03-05T20:05:00.369721Z",
+    "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "e5d4e2856e24e731f617a690aa2dd54c85714d609ee6a49b4d7b03afe7743263"
+    },
+    "digests": {
+      "blake2b_256": "e8f63eccfb530aac90ad1301c582da228e4763f19e719ac8200752a4841b0b2d",
+      "md5": "2debdcc6fbf4089e021b9a02e673a150",
+      "sha256": "346a8f024efeb749d2a5fca7ba8854474b1ff9af7c3faaf636a4548781136529"
+    },
+    "downloads": -1,
+    "filename": "fsspec-2023.10.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "2debdcc6fbf4089e021b9a02e673a150",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 166384,
+    "upload_time": "2023-10-21T17:37:02",
+    "upload_time_iso_8601": "2023-10-21T17:37:02.632902Z",
+    "url": "https://files.pythonhosted.org/packages/e8/f6/3eccfb530aac90ad1301c582da228e4763f19e719ac8200752a4841b0b2d/fsspec-2023.10.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+    },
+    "digests": {
+      "blake2b_256": "0026c4708ed3b0f08e8e6d7cbce3314ac130cb5352d1f62951b6fef7878f2b1e",
+      "md5": "0be33d153fb2d7be832e077fb258d599",
+      "sha256": "d1aca03ede943eb80ab3d63bb082c84b7aab85ea83bd0fd0c200260945fb49d9"
+    },
+    "downloads": -1,
+    "filename": "markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "0be33d153fb2d7be832e077fb258d599",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 20712,
+    "upload_time": "2026-10-02T23:04:25",
+    "upload_time_iso_8601": "2026-10-02T23:04:25.386168Z",
+    "url": "https://files.pythonhosted.org/packages/00/26/c4708ed3b0f08e8e6d7cbce3314ac130cb5352d1f62951b6fef7878f2b1e/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+    },
+    "digests": {
+      "blake2b_256": "43e37d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209",
+      "md5": "b602f86c858661636d89f4a40402360d",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    "downloads": -1,
+    "filename": "mpmath-1.3.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "b602f86c858661636d89f4a40402360d",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": null,
+    "size": 536198,
+    "upload_time": "2023-03-07T16:47:09",
+    "upload_time_iso_8601": "2023-03-07T16:47:09.197171Z",
+    "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "2039905bfe08510b724a9b3d16ff8d087889914358fda23faf669cc51efaa4dd"
+    },
+    "digests": {
+      "blake2b_256": "9505ed974ce87fe8c8843855daa2136b3409ee1c126707ab54a8b72815c08b49",
+      "md5": "19211610fba962c56c0a620a6485ca50",
+      "sha256": "a2294514340cfe4e8f4f9e5c66c702744c4a117d25e618bd08469d0bfed1e2e5"
+    },
+    "downloads": -1,
+    "filename": "triton-2.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "19211610fba962c56c0a620a6485ca50",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": null,
+    "size": 167900779,
+    "upload_time": "2024-01-10T03:11:56",
+    "upload_time_iso_8601": "2024-01-10T03:11:56.576448Z",
+    "url": "https://files.pythonhosted.org/packages/95/05/ed974ce87fe8c8843855daa2136b3409ee1c126707ab54a8b72815c08b49/triton-2.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "1ae9c80b60e0812970de0735e5024fade5e0e4274037a1cea9dbd22c5f58eb6b"
+    },
+    "digests": {
+      "blake2b_256": "b69fc64c03f49d6fbc56196664d05dba14e3a561038a81a638eeb47f4d4cfd48",
+      "md5": "22146e1b62d3c4e580a7c70fa093c9c6",
+      "sha256": "339b385f50c309763ca65456ec75e17bbefcbbf2893f462cb8b90584cd27a1c2"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cuda_nvrtc_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "22146e1b62d3c4e580a7c70fa093c9c6",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 23671734,
+    "upload_time": "2023-04-19T15:48:32",
+    "upload_time_iso_8601": "2023-04-19T15:48:32.420832Z",
+    "url": "https://files.pythonhosted.org/packages/b6/9f/c64c03f49d6fbc56196664d05dba14e3a561038a81a638eeb47f4d4cfd48/nvidia_cuda_nvrtc_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "f7f3f672a8c4674db4c6103d1f36359252fb615b888ca113c6cd702805de6284"
+    },
+    "digests": {
+      "blake2b_256": "ebd5c68b1d2cdfcc59e72e8a5949a37ddb22ae6cade80cd4a57a84d4c8b55472",
+      "md5": "5c2f3666a8979b4017f985479a76551b",
+      "sha256": "6e258468ddf5796e25f1dc591a31029fa317d97a0a94ed93468fc86301d61e40"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cuda_runtime_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "5c2f3666a8979b4017f985479a76551b",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 823596,
+    "upload_time": "2023-04-19T15:47:22",
+    "upload_time_iso_8601": "2023-04-19T15:47:22.471763Z",
+    "url": "https://files.pythonhosted.org/packages/eb/d5/c68b1d2cdfcc59e72e8a5949a37ddb22ae6cade80cd4a57a84d4c8b55472/nvidia_cuda_runtime_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "c6b3b1ede96264febefb93e56b60095b47bc5c8dc7d170dbf5910dec35e084fb"
+    },
+    "digests": {
+      "blake2b_256": "7e006b218edd739ecfc60524e585ba8e6b00554dd908de2c9c66c1af3e44e18d",
+      "md5": "98511608769dfa7c10670a68dcefbc66",
+      "sha256": "e54fde3983165c624cb79254ae9818a456eb6e87a7fd4d56a2352c24ee542d7e"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cuda_cupti_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "98511608769dfa7c10670a68dcefbc66",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 14109015,
+    "upload_time": "2023-04-19T15:47:32",
+    "upload_time_iso_8601": "2023-04-19T15:47:32.502317Z",
+    "url": "https://files.pythonhosted.org/packages/7e/00/6b218edd739ecfc60524e585ba8e6b00554dd908de2c9c66c1af3e44e18d/nvidia_cuda_cupti_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "00d821a80b25050028f36eff9315baeb142a940ab3b0fbfea528f11123d5f998"
+    },
+    "digests": {
+      "blake2b_256": "ff74a2e2be7fb83aaedec84f391f082cf765dfb635e7caa9b49065f73e4835d8",
+      "md5": "5b38f0660e1177435a97c252c9f2366a",
+      "sha256": "5ccb288774fdfb07a7e7025ffec286971c06d8d7b4fb162525334616d7629ff9"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cudnn_cu12-8.9.2.26-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "5b38f0660e1177435a97c252c9f2366a",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 731725872,
+    "upload_time": "2023-06-01T19:24:57",
+    "upload_time_iso_8601": "2023-06-01T19:24:57.328849Z",
+    "url": "https://files.pythonhosted.org/packages/ff/74/a2e2be7fb83aaedec84f391f082cf765dfb635e7caa9b49065f73e4835d8/nvidia_cudnn_cu12-8.9.2.26-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "f3c72b2e053f0e8b3f9c255e6bc35f5b6ee48a4dc6165e0df76c547a519b3e4c"
+    },
+    "digests": {
+      "blake2b_256": "376d121efd7382d5b0284239f4ab1fc1590d86d34ed4a4a2fdb13b30ca8e5740",
+      "md5": "28e0d4512f220a30cc3618dc37c38ba2",
+      "sha256": "ee53ccca76a6fc08fb9701aa95b6ceb242cdaab118c3bb152af4e579af792728"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "28e0d4512f220a30cc3618dc37c38ba2",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 410594774,
+    "upload_time": "2023-04-19T15:50:03",
+    "upload_time_iso_8601": "2023-04-19T15:50:03.519916Z",
+    "url": "https://files.pythonhosted.org/packages/37/6d/121efd7382d5b0284239f4ab1fc1590d86d34ed4a4a2fdb13b30ca8e5740/nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "eadc61a464ce74756187ef82253dd3937fd10f54373b07e625a258c969ddaa38"
+    },
+    "digests": {
+      "blake2b_256": "8694eb540db023ce1d162e7bea9f8f5aa781d57c65aed513c33ee9a5123ead4d",
+      "md5": "b657dcfe3866722973a29ab5ec48e67c",
+      "sha256": "794e3948a1aa71fd817c3775866943936774d1c14e7628c74f6f7417224cdf56"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cufft_cu12-11.0.2.54-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "b657dcfe3866722973a29ab5ec48e67c",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 121635161,
+    "upload_time": "2023-04-19T15:50:46",
+    "upload_time_iso_8601": "2023-04-19T15:50:46.000809Z",
+    "url": "https://files.pythonhosted.org/packages/86/94/eb540db023ce1d162e7bea9f8f5aa781d57c65aed513c33ee9a5123ead4d/nvidia_cufft_cu12-11.0.2.54-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "4d3486a2c76b2cd511418bac8c76bd379bf0383d73cf50e79d95748a6ef8353e"
+    },
+    "digests": {
+      "blake2b_256": "44314890b1c9abc496303412947fc7dcea3d14861720642b49e8ceed89636705",
+      "md5": "028ed4deae2c4cf692eacdfc378416d5",
+      "sha256": "9d264c5036dde4e64f1de8c50ae753237c12e0b1348738169cd0f8a536c0e1e0"
+    },
+    "downloads": -1,
+    "filename": "nvidia_curand_cu12-10.3.2.106-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "028ed4deae2c4cf692eacdfc378416d5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 56467784,
+    "upload_time": "2023-04-19T15:51:04",
+    "upload_time_iso_8601": "2023-04-19T15:51:04.804662Z",
+    "url": "https://files.pythonhosted.org/packages/44/31/4890b1c9abc496303412947fc7dcea3d14861720642b49e8ceed89636705/nvidia_curand_cu12-10.3.2.106-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "6fc6719f1dd9548c2db532819f38155e35eef3efe944beb006460c4d5ee2ea00"
+    },
+    "digests": {
+      "blake2b_256": "bc1d8de1e5c67099015c834315e333911273a8c6aaba78923dd1d1e25fc5f217",
+      "md5": "4959bcf489737945efbdf477e84af9ab",
+      "sha256": "8a7ec542f0412294b15072fa7dab71d31334014a69f953004ea7a118206fe0dd"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cusolver_cu12-11.4.5.107-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "4959bcf489737945efbdf477e84af9ab",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 124161928,
+    "upload_time": "2023-04-19T15:51:25",
+    "upload_time_iso_8601": "2023-04-19T15:51:25.781292Z",
+    "url": "https://files.pythonhosted.org/packages/bc/1d/8de1e5c67099015c834315e333911273a8c6aaba78923dd1d1e25fc5f217/nvidia_cusolver_cu12-11.4.5.107-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "5e906d1382f59450b1ee00eeeca971f5d8a3356416dba3d2ddf70e1a3348b178"
+    },
+    "digests": {
+      "blake2b_256": "655bcfaeebf25cd9fdec14338ccb16f6b2c4c7fa9163aefcf057d86b9cc248bb",
+      "md5": "6051c9ae98d4a2bb40a7aad71d000dd5",
+      "sha256": "f3b50f42cf363f86ab21f720998517a659a48131e8d538dc02f8768237bd884c"
+    },
+    "downloads": -1,
+    "filename": "nvidia_cusparse_cu12-12.1.0.106-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "6051c9ae98d4a2bb40a7aad71d000dd5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 195958278,
+    "upload_time": "2023-04-19T15:51:49",
+    "upload_time_iso_8601": "2023-04-19T15:51:49.939678Z",
+    "url": "https://files.pythonhosted.org/packages/65/5b/cfaeebf25cd9fdec14338ccb16f6b2c4c7fa9163aefcf057d86b9cc248bb/nvidia_cusparse_cu12-12.1.0.106-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "4b97c286a32813dc94e046fefeeccfa03d8e2712db0ce36438b655aa4781ce6c"
+    },
+    "digests": {
+      "blake2b_256": "3800d0d4e48aef772ad5aebcf70b73028f88db6e5640b36c38e90445b7a57c45",
+      "md5": "3f6dcdafe41b41a1718027c0607c5099",
+      "sha256": "a9734707a2c96443331c1e48c717024aa6678a0e2a4cb66b2c364d18cee6b48d"
+    },
+    "downloads": -1,
+    "filename": "nvidia_nccl_cu12-2.19.3-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "3f6dcdafe41b41a1718027c0607c5099",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 165987969,
+    "upload_time": "2023-10-24T16:16:24",
+    "upload_time_iso_8601": "2023-10-24T16:16:24.789619Z",
+    "url": "https://files.pythonhosted.org/packages/38/00/d0d4e48aef772ad5aebcf70b73028f88db6e5640b36c38e90445b7a57c45/nvidia_nccl_cu12-2.19.3-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "2cfd177aaca46fc938cb1476fc9cd306a1b0c402d01112096db98fd64ebe6776"
+    },
+    "digests": {
+      "blake2b_256": "dad38057f0587683ed2fcd4dbfbdfdfa807b9160b809976099d36b8f60d08f03",
+      "md5": "f3af98ea7524b455fb737f97d2ba4b04",
+      "sha256": "dc21cf308ca5691e7c04d962e213f8a4aa9bbfa23d95412f452254c2caeb09e5"
+    },
+    "downloads": -1,
+    "filename": "nvidia_nvtx_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "f3af98ea7524b455fb737f97d2ba4b04",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 99138,
+    "upload_time": "2023-04-19T15:48:43",
+    "upload_time_iso_8601": "2023-04-19T15:48:43.556196Z",
+    "url": "https://files.pythonhosted.org/packages/da/d3/8057f0587683ed2fcd4dbfbdfdfa807b9160b809976099d36b8f60d08f03/nvidia_nvtx_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "9345444e66d2f4eae7915c2733b7fb8574019f8b6e0e5026707c2b680ae14ddd"
+    },
+    "digests": {
+      "blake2b_256": "e2d219760b2ee3bfe3b32feec7f69484ed4942d053198481c4abc7afd10f3ab0",
+      "md5": "392eccd084500828f7533d2ac07da208",
+      "sha256": "015fed699b390ce3b8a8578d822d501a4194d0a341d3859554067c1ab291cb85"
+    },
+    "downloads": -1,
+    "filename": "nvidia_nvjitlink_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "392eccd084500828f7533d2ac07da208",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3",
+    "size": 19760890,
+    "upload_time": "2023-04-19T15:52:41",
+    "upload_time_iso_8601": "2023-04-19T15:52:41.577421Z",
+    "url": "https://files.pythonhosted.org/packages/e2/d2/19760b2ee3bfe3b32feec7f69484ed4942d053198481c4abc7afd10f3ab0/nvidia_nvjitlink_cu12-12.1.105-py3-none-manylinux1_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  }
+]

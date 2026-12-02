@@ -1,0 +1,20 @@
+[
+  {
+    "name": "cutlass",
+    "commit": "ffa34e70756b0bc744e1dfcc115b5a991a68f132",
+    "archive_sha256": "16632fc9cf47dee2d4a9da13834e6984d3eaa9daf84b25b7ac30740435c0d0c5",
+    "source": "official GitHub codeload archive"
+  },
+  {
+    "name": "fast-hadamard-transform",
+    "commit": "4ea722e434e3d4f2a14522341959ebdbe62be2de",
+    "archive_sha256": "40d152b37267d2f856c4e6ca28ef60d508dab570ae61b74a21d79bba588f1915",
+    "source": "official GitHub codeload archive"
+  },
+  {
+    "name": "nvbench",
+    "commit": "d8dced8a64d9ce305add92fa6d274fd49b569b7e",
+    "archive_sha256": "99f69118d23500cf8105c959dc292b02cb00afc667615532c6f9530d218ee9d3",
+    "source": "official GitHub codeload archive"
+  }
+]
