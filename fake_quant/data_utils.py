@@ -1,6 +1,18 @@
+import os
+from pathlib import Path
+
 import datasets
+import pyarrow.parquet as parquet
 import random
 import transformers
+
+def load_wikitext2_split(split):
+    local_dir = os.environ.get('QUAROT_WIKITEXT2_DIR')
+    if local_dir:
+        table = parquet.read_table(Path(local_dir) / f'{split}.parquet', columns=['text'])
+        return datasets.Dataset(table)
+    return datasets.load_dataset('wikitext', 'wikitext-2-raw-v1', split=split)
+
 
 def get_wikitext2(nsamples, seed, seqlen, model, hf_token, eval_mode=False):
     
@@ -10,11 +22,11 @@ def get_wikitext2(nsamples, seed, seqlen, model, hf_token, eval_mode=False):
         tokenizer = transformers.AutoTokenizer.from_pretrained(model, use_fast=False, use_auth_token=hf_token)
         
     if eval_mode:
-        testdata = datasets.load_dataset('wikitext', 'wikitext-2-raw-v1', split='test')
+        testdata = load_wikitext2_split('test')
         testenc = tokenizer("\n\n".join(testdata['text']), return_tensors='pt')
         return testenc
     else:
-        traindata = datasets.load_dataset('wikitext', 'wikitext-2-raw-v1', split='train')
+        traindata = load_wikitext2_split('train')
         trainenc = tokenizer("\n\n".join(traindata['text']), return_tensors='pt')    
         random.seed(seed)
         trainloader = []

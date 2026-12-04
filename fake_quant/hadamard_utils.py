@@ -55,7 +55,7 @@ def get_hadK(n, transpose=False):
     return hadK, K
 
 
-def matmul_hadU(X, transpose=False):
+def matmul_hadU(X, transpose=False): # 主要是做跨通道混合
     n = X.shape[-1]
     hadK, K = get_hadK(n, transpose)
     input = X.clone().view(-1, n, 1)

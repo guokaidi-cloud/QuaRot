@@ -15,6 +15,7 @@ def get_minq_maxq(bits, sym):
 
     return minq, maxq
 
+# 非对称
 def asym_quant(x, scale, zero, maxq):
     scale = scale.to(x.device)
     zero = zero.to(x.device)
@@ -27,6 +28,7 @@ def asym_dequant(q, scale, zero):
 def asym_quant_dequant(x, scale, zero, maxq):
     return asym_dequant(*asym_quant(x, scale, zero, maxq))
 
+# 对称
 def sym_quant(x, scale, maxq):
     scale = scale.to(x.device)
     q = torch.clamp(torch.round(x / scale), -(maxq+1), maxq)
@@ -39,7 +41,7 @@ def sym_quant_dequant(x, scale, maxq):
 
 
 def two_compl(x, bits: int):
-    return torch.where(x < 0, 2 ** bits + x, x)
+    return torch.where(x < 0, 2 ** bits + x, x)  # 把负数改写成 bits 位补码对应的非负数值
 
 # Pack the int tensor. Each uint8 stores two int4 value.
 def pack_i4(q):
@@ -188,10 +190,10 @@ class ActQuantWrapper(torch.nn.Module):
 
     def __init__(self, module:torch.nn.Linear):
         super(ActQuantWrapper, self).__init__()
-        assert isinstance(module, torch.nn.Linear)
+        assert isinstance(module, torch.nn.Linear) # 必须是线性层
         self.module = module
-        self.weight = module.weight
-        self.bias = module.bias
+        self.weight = module.weight # gemm的权重
+        self.bias = module.bias # gemm的偏置
         self.quantizer = ActQuantizer()
         self.out_quantizer = ActQuantizer()
         self.register_buffer('had_K', torch.tensor(0))
@@ -271,13 +273,13 @@ class WeightQuantizer(torch.nn.Module):
         bits, perchannel=False, sym=True,
         mse=False, norm=2.4, grid=100, maxshrink=.8,
     ):
-        self.bits = bits
-        self.perchannel = perchannel
-        self.sym = sym
-        self.mse = mse
-        self.norm = norm
-        self.grid = grid
-        self.maxshrink = maxshrink
+        self.bits = bits # 每个权重用几位
+        self.perchannel = perchannel # 每行一个channel
+        self.sym = sym # 是否对称量化
+        self.mse = mse # 不直接用权重的最大绝对值当范围，而是把范围往里收，留下量化误差最小的一档
+        self.norm = norm # 量化误差的最小化目标
+        self.grid = grid # 把范围往里收的步长
+        self.maxshrink = maxshrink # 把范围往里收的最大比例
         if sym:
             self.maxq = torch.tensor(2**(bits-1)-1)
         else:
@@ -369,28 +371,16 @@ def add_actquant(module, name='', layers=[torch.nn.Linear,
                                           transformers.models.falcon.modeling_falcon.FalconLinear]):
     if isinstance(module, ActQuantWrapper):
         return
-    for attr in dir(module):
-        tmp = getattr(module, attr)
-        if type(tmp) in layers:
-            setattr(module, attr, ActQuantWrapper(tmp))
-        if type(tmp) == torch.nn.Sequential:
-            replaced = []
-            for i, child in enumerate(tmp.children()):
-                if type(child) in layers:
-                    replaced.append(ActQuantWrapper(child))
-                else:
-                    replaced.append(child)
-            setattr(module, attr, torch.nn.Sequential(*replaced))
-        if type(tmp) == torch.nn.ModuleList:
-            replaced = []
-            for i, child in enumerate(tmp.children()):
-                if type(child) in layers:
-                    replaced.append(ActQuantWrapper(child))
-                else:
-                    replaced.append(child)
-            setattr(module, attr, torch.nn.ModuleList(replaced))
-    for name1, child in module.named_children():
-        add_actquant(child, name + '.' + name1 if name != '' else name1, layers)
+    # Visit registered children only; Transformers exposes optional RoPE caches as properties.
+    for child_name, child in module._modules.items():
+        if child is None or isinstance(child, ActQuantWrapper):
+            continue
+        if type(child) in layers:
+            setattr(module, child_name, ActQuantWrapper(child))
+        else:
+            child_path = f'{name}.{child_name}' if name else child_name
+            add_actquant(child, child_path, layers)
+
 
 def find_qlayers(module, layers=[torch.nn.Linear,
                                 ActQuantWrapper], name=''):

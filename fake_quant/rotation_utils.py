@@ -16,14 +16,14 @@ def fuse_ln_linear(layernorm: torch.nn.Module, linear_layers: typing.Iterable[to
         linear_dtype = linear.weight.dtype
 
         # Calculating new weight and bias
-        W_ = linear.weight.data.double()
-        linear.weight.data = (W_ * layernorm.weight.double()).to(linear_dtype)
+        W_ = linear.weight.data.double() # 取出融合前的权重，double是为了精度
+        linear.weight.data = (W_ * layernorm.weight.double()).to(linear_dtype) # 把归一化层的缩放 γ 乘进权重
 
-        if hasattr(layernorm, 'bias'):
-            if linear.bias is None:
-                linear.bias = torch.nn.Parameter(torch.zeros(linear.out_features, dtype=torch.float64))
-            linear.bias.data = linear.bias.data.double() + torch.matmul(W_, layernorm.bias.double())
-            linear.bias.data = linear.bias.data.to(linear_dtype)
+        if hasattr(layernorm, 'bias'): # 如果归一化层有偏置
+            if linear.bias is None: # 如果线性层没有偏置
+                linear.bias = torch.nn.Parameter(torch.zeros(linear.out_features, dtype=torch.float64)) # 创建一个全零的偏置
+            linear.bias.data = linear.bias.data.double() + torch.matmul(W_, layernorm.bias.double()) # 把归一化层的偏置加到线性层的偏置
+            linear.bias.data = linear.bias.data.to(linear_dtype) # 把偏置转换为线性层的dtype
             
 def bake_mean_into_linear(linear: torch.nn.Linear) -> None:
     """

@@ -12,15 +12,9 @@ def evaluator(model, testenc, dev, args):
 
     model.eval()
 
-    if 'opt' in args.model:
-        opt_type = True
-        llama_type = False
-    elif 'meta' in args.model:
-        llama_type = True
-        opt_type = False
-    else:
-        raise ValueError(f'Unknown model {args.model}')
-
+    model_type = model_utils.get_model_type(model)
+    opt_type = model_type == model_utils.OPT_MODEL
+    llama_type = model_type == model_utils.LLAMA_MODEL
 
     use_cache = model.config.use_cache
     model.config.use_cache = False
